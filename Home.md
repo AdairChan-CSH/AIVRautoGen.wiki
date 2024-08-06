@@ -1,4 +1,4 @@
-Welcome to the vr-ai3gen wiki!
+Welcome to the VR-Ai3gen wiki!
 
 Heal their usage of old VR heatset with direct display VR mod for all games. Virtual Reality Auto depth VR prediction, precedion, AI, convertor
 
