@@ -10,7 +10,7 @@ download recordRTC on git
 
 put this project files in their simple demo folder (no need of hosting)
 
-open "vr9.html", "vr93.html"
+open "vr9.html", "vr96.html"
 
 click buttons, select screens, notifications
 
